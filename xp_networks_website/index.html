@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="XP Networks Remote — your stream, your control, anywhere.">
+  <meta name="theme-color" content="#080f20">
+  <title>XP NETWORKS — Your Stream. Your Control. Anywhere.</title>
+  <style>
+    :root{--bg:#080f20;--panel:#101b32;--panel2:#142440;--blue:#398bff;--cyan:#6bd8ff;--white:#f4f7ff;--muted:#a9b7ce;--line:#263957}
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;background:radial-gradient(ellipse at 75% 0%,#142c51 0,transparent 38%),var(--bg);color:var(--white);font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+    header{position:sticky;top:0;z-index:5;background:#080f20e8;backdrop-filter:blur(14px);border-bottom:1px solid #ffffff12}
+    nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .brand{font-weight:850;letter-spacing:.13em;font-size:17px}.brand span{color:var(--cyan)}
+    .navlinks{display:flex;gap:26px;color:var(--muted);font-size:14px}.navlinks a:hover{color:white}
+    .btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 19px;border-radius:10px;background:linear-gradient(110deg,var(--blue),#2863dc);font-weight:750;border:1px solid #72b5ff55;box-shadow:0 8px 30px #1e6be533}
+    .btn.secondary{background:#ffffff08;border:1px solid var(--line);box-shadow:none}
+    .hero{padding:105px 0 90px;display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:55px}
+    .eyebrow{color:var(--cyan);font-size:12px;font-weight:800;letter-spacing:.2em;text-transform:uppercase}
+    h1{font-size:clamp(44px,6.6vw,76px);line-height:1.02;letter-spacing:-.055em;margin:18px 0 22px}
+    h1 em{font-style:normal;color:var(--cyan)}.lead{max-width:590px;color:var(--muted);font-size:18px}
+    .actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}
+    .visual{min-height:330px;border:1px solid #5b9aff44;border-radius:26px;background:linear-gradient(145deg,#172e51,#0c172b 68%);display:grid;place-items:center;position:relative;overflow:hidden;box-shadow:0 25px 90px #0006}
+    .visual:before,.visual:after{content:"";position:absolute;border:1px solid #69caff33;border-radius:50%;width:310px;height:310px}
+    .visual:after{width:220px;height:220px}
+    .orb{width:135px;height:135px;border-radius:32px;transform:rotate(45deg);background:linear-gradient(135deg,#6bd8ff,#2868f0);box-shadow:0 0 75px #398bff88;display:grid;place-items:center}
+    .orb b{transform:rotate(-45deg);font-size:46px;color:#07152d}
+    .visual small{position:absolute;bottom:25px;color:#b9d8ff;letter-spacing:.18em;font-weight:700}
+    section{padding:76px 0;border-top:1px solid #ffffff10}
+    .section-head{max-width:650px;margin-bottom:34px}.section-head h2{font-size:clamp(30px,4vw,44px);line-height:1.1;letter-spacing:-.035em;margin:10px 0}
+    .section-head p{color:var(--muted)}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}
+    .card{padding:25px;border:1px solid var(--line);border-radius:16px;background:linear-gradient(145deg,#142440aa,#0e192caa)}
+    .ico{width:42px;height:42px;border-radius:12px;background:#398bff20;color:var(--cyan);display:grid;place-items:center;font-size:20px;margin-bottom:16px}
+    .card h3{margin:0 0 8px}.card p{margin:0;color:var(--muted);font-size:14px}
+    .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;counter-reset:step}
+    .step{border-left:2px solid #398bff;padding:3px 0 3px 20px}.step:before{counter-increment:step;content:"0" counter(step);color:var(--cyan);font-weight:850;letter-spacing:.12em}.step h3{margin:8px 0}.step p{margin:0;color:var(--muted);font-size:14px}
+    .access{display:grid;grid-template-columns:1fr .8fr;gap:35px;align-items:center;background:linear-gradient(130deg,#142d50,#101b30);border:1px solid #3e6ba0;border-radius:22px;padding:36px}
+    .access h2{font-size:36px;line-height:1.1;margin:10px 0}.access p{color:var(--muted)}
+    .notice{font-size:12px;color:#91a5c1;margin-top:12px}
+    footer{padding:32px 0;color:var(--muted);font-size:13px;border-top:1px solid #ffffff12}
+    .foot{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
+    @media(max-width:760px){.navlinks{display:none}.hero{grid-template-columns:1fr;padding:70px 0}.visual{min-height:260px}.cards,.steps{grid-template-columns:1fr}.access{grid-template-columns:1fr;padding:26px}}
+  </style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+  <a class="brand" href="#home">XP <span>NETWORKS</span></a>
+  <div class="navlinks"><a href="#features">Features</a><a href="#how">How it works</a><a href="#access">Request access</a></div>
+  <a class="btn secondary" href="#access">Get access</a>
+</nav></div></header>
+<main id="home">
+  <div class="wrap hero">
+    <div>
+      <div class="eyebrow">XP NETWORKS · REMOTE CONTROL</div>
+      <h1>Your stream.<br><em>Your control.</em><br>Anywhere.</h1>
+      <p class="lead">Manage your streaming setup remotely with XP Networks Remote. A simple companion experience designed to help you stay connected to your stream.</p>
+      <div class="actions"><a class="btn" href="#access">Request early access</a><a class="btn secondary" href="#features">Explore features</a></div>
+    </div>
+    <div class="visual" aria-label="Abstract XP Networks brand artwork"><div class="orb"><b>XP</b></div><small>CONNECTED · CONTROLLED · REMOTE</small></div>
+  </div>
+  <section id="features"><div class="wrap">
+    <div class="section-head"><div class="eyebrow">BUILT FOR YOUR SETUP</div><h2>Remote control, made simple.</h2><p>XP Networks Remote is being prepared for an early-access release. The goal: a clear, straightforward way to connect to your own streaming setup.</p></div>
+    <div class="cards">
+      <article class="card"><div class="ico">⌁</div><h3>Remote access</h3><p>Reach your own setup when you're away, using a secure connection configured for your devices.</p></article>
+      <article class="card"><div class="ico">◈</div><h3>Simple experience</h3><p>A clean companion interface designed to make everyday stream control easier.</p></article>
+      <article class="card"><div class="ico">✓</div><h3>Early access</h3><p>Access will be reviewed before invitations are sent. The software is not yet presented as a public stable release.</p></article>
+    </div>
+  </div></section>
+  <section id="how"><div class="wrap">
+    <div class="section-head"><div class="eyebrow">THE PROCESS</div><h2>How early access works</h2><p>We're keeping the first release small while setup, security and compatibility are tested.</p></div>
+    <div class="steps">
+      <div class="step"><h3>Send a request</h3><p>Share the basic information needed to review an early-access request.</p></div>
+      <div class="step"><h3>Application review</h3><p>Requests are checked before any invitation is issued.</p></div>
+      <div class="step"><h3>Receive an invitation</h3><p>If accepted, you'll receive setup guidance and the relevant download information.</p></div>
+    </div>
+  </div></section>
+  <section id="access"><div class="wrap">
+    <div class="access">
+      <div><div class="eyebrow">LIMITED EARLY ACCESS</div><h2>Be part of the first release.</h2><p>Interested in testing XP Networks Remote? Use the request form to tell us a little about your setup.</p><div class="notice">The request form is not connected yet. Add your own Google Form link before publishing this website.</div></div>
+      <div><a class="btn" href="ADD_YOUR_GOOGLE_FORM_LINK_HERE" id="requestBtn">Request access <span aria-hidden="true">&nbsp; →</span></a><p class="notice">Do not submit passwords, OBS WebSocket keys, pairing codes, or other private credentials in an application.</p></div>
+    </div>
+  </div></section>
+</main>
+<footer><div class="wrap foot"><div><strong>XP NETWORKS</strong><br><span>Your Stream. Your Control. Anywhere.</span></div><div>Independent early-access project · © <span id="year"></span> XP NETWORKS</div></div></footer>
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+  const link = document.getElementById('requestBtn');
+  if (link.getAttribute('href') === 'ADD_YOUR_GOOGLE_FORM_LINK_HERE') {
+    link.addEventListener('click', e => { e.preventDefault(); alert('The request form has not been connected yet. Add your Google Forms link in index.html first.'); });
+  }
+</script>
+</body>
+</html>
